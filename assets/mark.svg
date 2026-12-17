@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" style="color:#F2B33D">
+<defs>
+<linearGradient id="trail-main" x1="16" y1="16" x2="88" y2="106" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="currentColor" stop-opacity="0"></stop>
+<stop offset="1" stop-color="currentColor" stop-opacity="1"></stop>
+</linearGradient>
+</defs>
+<path d="M60.9 72.2 L60.8 73.1 L60.7 74.0 L60.5 74.8 L60.4 75.6 L60.3 76.4 L60.2 77.1 L60.2 77.7 L60.2 78.3 L60.3 78.8 L60.4 79.3 L60.6 79.7 L60.9 80.1 L61.2 80.4 L61.6 80.6 L62.1 80.8 L62.6 81.0 L63.2 81.1 L63.9 81.2 L64.7 81.2 L65.5 81.3 L66.3 81.4 L67.2 81.4 L68.1 81.5 L69.0 81.6 L70.0 81.7 L70.9 81.8 L71.8 82.0 L72.7 82.2 L73.6 82.5 L74.5 82.8 L75.3 83.2 L76.0 83.7 L76.7 84.2 L77.3 84.7 L77.9 85.4 L78.4 86.1 L78.8 86.8 L79.2 87.6 L79.4 88.4 L79.6 89.3 L79.8 90.2 L79.9 91.1 L79.9 92.1 L79.8 93.0 L79.8 93.9 L79.7 94.9 L79.6 95.8 L79.4 96.7 L79.3 97.6 L79.2 98.4 L79.0 99.2 L78.9 99.9 L78.9 100.6 L78.9 101.3 L78.9 101.8 L79.0 102.3 L79.1 102.8 L79.3 103.2 L79.6 103.5 L80.0 103.8 L80.4 104.0 L80.9 104.2 L81.5 104.3 L82.1 104.4 L82.8 104.5 L83.6 104.6 L84.4 104.7 L85.3 104.7 L86.1 104.8 L87.1 104.8" fill="none" stroke="url(#trail-main)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+<polygon points="60,50 102,71 60,92 18,71" fill="#10221F" fill-opacity="0.6"></polygon>
+<g stroke="#4F6B64" stroke-width="1.2" stroke-linecap="round">
+<line x1="60" y1="50" x2="102" y2="71"></line>
+<line x1="46" y1="57" x2="88" y2="78"></line>
+<line x1="32" y1="64" x2="74" y2="85"></line>
+<line x1="18" y1="71" x2="60" y2="92"></line>
+<line x1="60" y1="50" x2="18" y2="71"></line>
+<line x1="74" y1="57" x2="32" y2="78"></line>
+<line x1="88" y1="64" x2="46" y2="85"></line>
+<line x1="102" y1="71" x2="60" y2="92"></line>
+</g>
+<g fill="#E6E9DF">
+<circle cx="60" cy="50" r="3.2"></circle><circle cx="74" cy="57" r="3.2"></circle><circle cx="88" cy="64" r="3.2"></circle><circle cx="102" cy="71" r="3.2"></circle><circle cx="46" cy="57" r="3.2"></circle><circle cx="60" cy="64" r="3.2"></circle><circle cx="74" cy="71" r="3.2"></circle><circle cx="88" cy="78" r="3.2"></circle><circle cx="32" cy="64" r="3.2"></circle><circle cx="46" cy="71" r="3.2"></circle><circle cx="60" cy="78" r="3.2"></circle><circle cx="74" cy="85" r="3.2"></circle><circle cx="18" cy="71" r="3.2"></circle><circle cx="32" cy="78" r="3.2"></circle><circle cx="46" cy="85" r="3.2"></circle><circle cx="60" cy="92" r="3.2"></circle>
+</g>
+<path d="M16.0 16.0 L16.8 16.6 L17.7 17.2 L18.6 17.8 L19.4 18.5 L20.3 19.2 L21.1 20.0 L21.8 21.0 L22.4 22.0 L22.8 23.1 L23.1 24.3 L23.3 25.6 L23.4 26.8 L23.4 28.1 L23.3 29.4 L23.2 30.6 L23.1 31.7 L23.1 32.6 L23.4 33.3 L23.9 33.7 L24.6 34.1 L25.5 34.3 L26.5 34.5 L27.7 34.6 L29.0 34.7 L30.4 34.8 L31.9 34.9 L33.3 35.1 L34.8 35.4 L36.2 35.8 L37.5 36.3 L38.7 37.0 L39.8 37.9 L40.7 38.8 L41.4 40.0 L41.9 41.2 L42.3 42.5 L42.5 44.0 L42.5 45.4 L42.5 46.9 L42.3 48.4 L42.1 49.8 L41.9 51.2 L41.7 52.5 L41.6 53.6 L41.5 54.6 L41.6 55.5 L41.8 56.2 L42.2 56.8 L42.8 57.2 L43.5 57.5 L44.5 57.7 L45.5 57.9 L46.8 58.0 L48.1 58.0 L49.5 58.1 L51.0 58.3 L52.5 58.5 L53.9 58.8 L55.3 59.3 L56.6 59.9 L57.7 60.6 L58.7 61.5 L59.6 62.5 L60.2 63.7 L60.7 64.9 L61.0 66.3 L61.2 67.7 L61.2 69.2 L61.1 70.7 L60.9 72.2" fill="none" stroke="url(#trail-main)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+<ellipse cx="60.9" cy="72.2" rx="8" ry="4" fill="none" stroke="currentColor" stroke-width="1.4"></ellipse>
+<circle cx="87.1" cy="104.8" r="7" fill="currentColor" fill-opacity="0.18"></circle>
+<circle cx="87.1" cy="104.8" r="3.6" fill="currentColor"></circle>
+</svg>
