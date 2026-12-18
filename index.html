@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-l="en">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,7 +7,7 @@
 <meta name="description" content="LandauMaterials builds an AI formulation platform for defense and aerospace materials: structural adhesives, composite resins and battery electrolytes. Runs on-premise.">
 <meta property="og:title" content="LandauMaterials">
 <meta property="og:description" content="AI-driven formulation for defense and aerospace materials.">
-<meta property="og:image" content="assets/tek_sayfa_ozet.png">
+<meta property="og:image" content="assets/one_pager.png">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,7 +22,6 @@ html{scroll-behavior:smooth}
 body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
 h1,h2,h3,.brand,.num{font-family:"Space Grotesk",sans-serif}
 a{color:inherit}
-html[data-l=en] [lang=tr], html[data-l=tr] [lang=en]{display:none !important}
 .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
 
 /* nav */
@@ -33,9 +32,6 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .brand b{font-weight:700}.brand i{font-style:normal;color:var(--amber)}
 .links{display:flex;align-items:center;gap:26px;font-size:14px;color:var(--mute)}
 .links a{text-decoration:none}.links a:hover{color:var(--ink)}
-.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
-.lang button{background:none;border:0;color:var(--mute);font:600 12px Inter;padding:5px 11px;cursor:pointer}
-html[data-l=en] .lang [data-set=en], html[data-l=tr] .lang [data-set=tr]{background:var(--amber);color:var(--dark)}
 
 /* hero */
 .hero{padding:96px 0 88px;position:relative;overflow:hidden}
@@ -162,13 +158,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <div class="wrap">
     <a class="brand" href="#top"><svg><use href="#mark"/></svg><span><b>Landau</b><i>Materials</i></span></a>
     <div class="links">
-      <a href="#platform"><span lang="en">Platform</span><span lang="tr">Platform</span></a>
-      <a href="#results"><span lang="en">Results</span><span lang="tr">Sonuçlar</span></a>
-      <a href="#team"><span lang="en">Team</span><span lang="tr">Ekip</span></a>
-      <a href="#contact"><span lang="en">Contact</span><span lang="tr">İletişim</span></a>
-      <div class="lang" role="group" aria-label="Language">
-        <button data-set="en">EN</button><button data-set="tr">TR</button>
-      </div>
+      <a href="#platform">Platform</a>
+      <a href="#results">Results</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
     </div>
   </div>
 </nav>
@@ -176,15 +169,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <div class="eyebrow"><span lang="en">AI-driven materials formulation</span><span lang="tr">Yapay zekâ destekli malzeme formülasyonu</span></div>
-      <h1><span lang="en">The right material, with <em>fewer experiments.</em></span><span lang="tr">Daha az deneyle <em>doğru malzeme.</em></span></h1>
+      <div class="eyebrow">AI-driven materials formulation</div>
+      <h1>The right material, with <em>fewer experiments.</em></h1>
       <p class="lead">
-        <span lang="en">An AI formulation platform for defense and aerospace materials. Engineers describe the target properties; the platform proposes a short list of formulations worth testing, with predicted properties and confidence. It runs on the customer's own servers.</span>
-        <span lang="tr">Savunma ve havacılık malzemeleri için yapay zekâ destekli formülasyon platformu. Mühendis hedef özellikleri yazar, platform denenmeye değer birkaç formülasyonu tahmini özellikleri ve güven aralığıyla önerir. Firmanın kendi sunucusunda çalışır.</span>
+        An AI formulation platform for defense and aerospace materials. Engineers describe the target properties; the platform proposes a short list of formulations worth testing, with predicted properties and confidence. It runs on the customer's own servers.
+        
       </p>
       <div class="btns">
-        <a class="btn primary" href="#platform"><span lang="en">How it works</span><span lang="tr">Nasıl çalışır</span> →</a>
-        <a class="btn" href="assets/LandauMaterials_Sunum.pdf" target="_blank" rel="noopener"><span lang="en">Pitch deck (TR, PDF)</span><span lang="tr">Sunum (PDF)</span></a>
+        <a class="btn primary" href="#platform">How it works →</a>
+        <a class="btn" href="assets/LandauMaterials_Pitch_Deck.pdf" target="_blank" rel="noopener">Pitch deck (PDF)</a>
       </div>
     </div>
     <svg class="hero-mark" viewBox="0 0 120 120" role="img" aria-label="LandauMaterials logo"><use href="#mark"/></svg>
@@ -193,122 +186,122 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <section class="light" id="problem">
   <div class="wrap">
-    <div class="eyebrow" style="color:#B07A12"><span lang="en">The problem</span><span lang="tr">Problem</span></div>
-    <h2><span lang="en">High-performance materials are still developed by trial and error.</span><span lang="tr">Yüksek performanslı malzemeler hâlâ deneme-yanılmayla geliştiriliyor.</span></h2>
-    <p class="sub mute"><span lang="en">A single adhesive or resin can take months of sample preparation, curing and testing before it meets spec.</span><span lang="tr">Tek bir yapıştırıcı ya da reçine, şartnameyi karşılayana kadar aylarca numune hazırlama, kürleme ve test gerektirebiliyor.</span></p>
+    <div class="eyebrow" style="color:#B07A12">The problem</div>
+    <h2>High-performance materials are still developed by trial and error.</h2>
+    <p class="sub mute">A single adhesive or resin can take months of sample preparation, curing and testing before it meets spec.</p>
     <div class="grid3">
-      <div class="card"><div class="tag">01</div><h3><span lang="en">Slow and costly R&amp;D</span><span lang="tr">Uzun ve pahalı Ar-Ge</span></h3><p class="mute"><span lang="en">Every candidate needs a physical sample, a cure cycle and a test. Most of them fail.</span><span lang="tr">Her aday için numune, kürleme ve test gerekiyor. Çoğu aday eleniyor.</span></p></div>
-      <div class="card"><div class="tag">02</div><h3><span lang="en">Knowledge lives in people</span><span lang="tr">Bilgi kişilere bağlı</span></h3><p class="mute"><span lang="en">Component ratios are chosen by experience; old experiment data sits in scattered files.</span><span lang="tr">Oranlar tecrübeyle seçiliyor, eski deney verisi dağınık dosyalarda kalıyor.</span></p></div>
-      <div class="card"><div class="tag">03</div><h3><span lang="en">Data can't leave the building</span><span lang="tr">Veri dışarı çıkamıyor</span></h3><p class="mute"><span lang="en">Most materials-informatics tools are cloud-based. Defense suppliers can't upload formulation data.</span><span lang="tr">Mevcut yazılımların çoğu bulutta. Savunma firmaları formülasyon verisini dışarı yükleyemiyor.</span></p></div>
+      <div class="card"><div class="tag">01</div><h3>Slow and costly R&amp;D</h3><p class="mute">Every candidate needs a physical sample, a cure cycle and a test. Most of them fail.</p></div>
+      <div class="card"><div class="tag">02</div><h3>Knowledge lives in people</h3><p class="mute">Component ratios are chosen by experience; old experiment data sits in scattered files.</p></div>
+      <div class="card"><div class="tag">03</div><h3>Data can't leave the building</h3><p class="mute">Most materials-informatics tools are cloud-based. Defense suppliers can't upload formulation data.</p></div>
     </div>
   </div>
 </section>
 
 <section id="platform">
   <div class="wrap">
-    <div class="eyebrow"><span lang="en">Platform</span><span lang="tr">Platform</span></div>
-    <h2><span lang="en">Describe the target. Get formulations worth testing.</span><span lang="tr">Hedefi yaz, denenmeye değer formülasyonları al.</span></h2>
-    <p class="sub mute"><span lang="en">A closed loop between the model and the lab. Every test result makes the next round of suggestions better.</span><span lang="tr">Model ile laboratuvar arasında kapalı bir döngü. Her test sonucu bir sonraki önerileri iyileştirir.</span></p>
+    <div class="eyebrow">Platform</div>
+    <h2>Describe the target. Get formulations worth testing.</h2>
+    <p class="sub mute">A closed loop between the model and the lab. Every test result makes the next round of suggestions better.</p>
     <div class="grid4">
-      <div class="step"><div class="n">01 · <span lang="en">TARGET</span><span lang="tr">HEDEF</span></div><h3><span lang="en">Engineer writes it</span><span lang="tr">Mühendis yazar</span></h3><p><span lang="en">"An epoxy that bonds to aluminium and holds at 120 °C."</span><span lang="tr">"120 °C'ye dayanan, alüminyuma yapışan epoksi."</span></p></div>
-      <div class="step hl"><div class="n">02 · <span lang="en">AGENTS + MODELS</span><span lang="tr">AJANLAR + MODELLER</span></div><h3><span lang="en">Plan and predict</span><span lang="tr">Planla ve tahmin et</span></h3><p><span lang="en">Agents split the request; property models trained on measured data and simulation do the numbers.</span><span lang="tr">Ajanlar isteği böler; sayıları ölçülmüş veri ve simülasyonla eğitilmiş modeller tahmin eder.</span></p></div>
-      <div class="step"><div class="n">03 · <span lang="en">SUGGEST</span><span lang="tr">ÖNERİ</span></div><h3><span lang="en">5–10 candidates</span><span lang="tr">5–10 aday</span></h3><p><span lang="en">Each with predicted properties and a confidence range.</span><span lang="tr">Her biri tahmini özellikleri ve güven aralığıyla.</span></p></div>
-      <div class="step"><div class="n">04 · <span lang="en">TEST</span><span lang="tr">TEST</span></div><h3><span lang="en">Lab closes the loop</span><span lang="tr">Laboratuvar döngüyü kapatır</span></h3><p><span lang="en">Results flow back and the models update.</span><span lang="tr">Sonuçlar sisteme döner, modeller güncellenir.</span></p></div>
+      <div class="step"><div class="n">01 · TARGET</div><h3>Engineer writes it</h3><p>"An epoxy that bonds to aluminium and holds at 120 °C."</p></div>
+      <div class="step hl"><div class="n">02 · AGENTS + MODELS</div><h3>Plan and predict</h3><p>Agents split the request; property models trained on measured data and simulation do the numbers.</p></div>
+      <div class="step"><div class="n">03 · SUGGEST</div><h3>5–10 candidates</h3><p>Each with predicted properties and a confidence range.</p></div>
+      <div class="step"><div class="n">04 · TEST</div><h3>Lab closes the loop</h3><p>Results flow back and the models update.</p></div>
     </div>
     <div class="agents">
       <div>
-        <h3 style="margin:0 0 8px;font-size:22px"><span lang="en">Formulation agents</span><span lang="tr">Formülasyon ajanları</span></h3>
-        <p class="mute" style="margin:0;font-size:15px"><span lang="en">A local orchestrator LLM understands the request, routes the work and explains the result. It doesn't guess numbers. That is the job of the property models.</span><span lang="tr">Yerel bir yönetici dil modeli isteği anlar, işi dağıtır ve sonucu açıklar. Sayı tahmin etmez; o iş özellik modellerinin.</span></p>
+        <h3 style="margin:0 0 8px;font-size:22px">Formulation agents</h3>
+        <p class="mute" style="margin:0;font-size:15px">A local orchestrator LLM understands the request, routes the work and explains the result. It doesn't guess numbers. That is the job of the property models.</p>
       </div>
       <div class="chips">
-        <div class="chip"><b><span lang="en">Component selection</span><span lang="tr">Bileşen seçimi</span></b></div>
-        <div class="chip"><b><span lang="en">Ratio optimization</span><span lang="tr">Oran optimizasyonu</span></b> · <span lang="en">Bayesian, multi-objective</span><span lang="tr">Bayesçi, çok amaçlı</span></div>
-        <div class="chip"><b><span lang="en">Process</span><span lang="tr">Proses</span></b> · <span lang="en">cure cycle</span><span lang="tr">kürleme</span></div>
-        <div class="chip"><b><span lang="en">Critic</span><span lang="tr">Eleştirmen</span></b> · <span lang="en">rules, safety, compatibility</span><span lang="tr">kural, güvenlik, uyumluluk</span></div>
-        <div class="chip"><b><span lang="en">Experiment planning</span><span lang="tr">Deney planlama</span></b></div>
+        <div class="chip"><b>Component selection</b></div>
+        <div class="chip"><b>Ratio optimization</b> · Bayesian, multi-objective</div>
+        <div class="chip"><b>Process</b> · cure cycle</div>
+        <div class="chip"><b>Critic</b> · rules, safety, compatibility</div>
+        <div class="chip"><b>Experiment planning</b></div>
       </div>
     </div>
-    <div class="note"><span lang="en">Goal: reach the same result with fewer experiments, without formulation data ever leaving the company.</span><span lang="tr">Hedef: aynı sonuca daha az deneyle ulaşmak, formülasyon verisi firmanın dışına hiç çıkmadan.</span></div>
+    <div class="note">Goal: reach the same result with fewer experiments, without formulation data ever leaving the company.</div>
   </div>
 </section>
 
 <section class="light" id="local">
   <div class="wrap two">
     <div>
-      <div class="eyebrow" style="color:#B07A12"><span lang="en">Open and local</span><span lang="tr">Açık ve yerel</span></div>
-      <h2><span lang="en">An open model, adapted to the domain, running on-premise.</span><span lang="tr">Alana uyarlanmış, firmanın içinde çalışan açık bir model.</span></h2>
-      <p class="mute" style="font-size:17px"><span lang="en">We start from open-weight models such as Qwen and adapt them to materials work. LoRA freezes the base weights and trains two small matrices next to them, so roughly 1% of the parameters are updated.</span><span lang="tr">Qwen gibi açık ağırlıklı modellerden başlayıp onları malzeme işine uyarlıyoruz. LoRA ana ağırlıkları dondurur ve yanına iki küçük matris ekler; parametrelerin yaklaşık %1'i eğitilir.</span></p>
+      <div class="eyebrow" style="color:#B07A12">Open and local</div>
+      <h2>An open model, adapted to the domain, running on-premise.</h2>
+      <p class="mute" style="font-size:17px">We start from open-weight models such as Qwen and adapt them to materials work. LoRA freezes the base weights and trains two small matrices next to them, so roughly 1% of the parameters are updated.</p>
       <div class="eq">W = W<sub>0</sub> + <em>(α/r) · B · A</em></div>
       <p class="mute" style="font-size:14px;margin:0">r = 16, α = 32</p>
     </div>
     <div class="methods">
-      <div class="method"><b>RAG</b><span lang="en">Company documents and lab records</span><span lang="tr">Firma dokümanları ve deney kayıtları</span></div>
-      <div class="method"><b>LoRA / QLoRA</b><span lang="en">Lightweight fine-tuning</span><span lang="tr">Hafif ince ayar</span></div>
-      <div class="method"><b><span lang="en">Task adapters</span><span lang="tr">Görev adaptörleri</span></b><span lang="en">One per agent</span><span lang="tr">Her ajana ayrı</span></div>
-      <div class="method"><b>DPO</b><span lang="en">Aligned to engineer preferences</span><span lang="tr">Mühendis tercihine göre hizalama</span></div>
-      <div class="method"><b>RL (GRPO)</b><span lang="en">Rewards from verifiable targets</span><span lang="tr">Doğrulanabilir hedeflerle ödül</span></div>
-      <div class="method"><b><span lang="en">Continued pretraining</span><span lang="tr">Sürekli ön eğitim</span></b><span lang="en">Materials literature</span><span lang="tr">Malzeme literatürü</span></div>
+      <div class="method"><b>RAG</b>Company documents and lab records</div>
+      <div class="method"><b>LoRA / QLoRA</b>Lightweight fine-tuning</div>
+      <div class="method"><b>Task adapters</b>One per agent</div>
+      <div class="method"><b>DPO</b>Aligned to engineer preferences</div>
+      <div class="method"><b>RL (GRPO)</b>Rewards from verifiable targets</div>
+      <div class="method"><b>Continued pretraining</b>Materials literature</div>
     </div>
   </div>
 </section>
 
 <section id="results">
   <div class="wrap">
-    <div class="eyebrow"><span lang="en">First experiment</span><span lang="tr">İlk deneme</span></div>
-    <h2><span lang="en">A 1.5B model learned the task on a laptop GPU.</span><span lang="tr">1,5 milyarlık bir model dizüstü GPU'da görevi öğrendi.</span></h2>
-    <p class="sub mute"><span lang="en">We fine-tuned Qwen2.5-1.5B with QLoRA on NASA's public outgassing database. Given a material and its conditions, the model returns TML / CVCM values and a pass/fail call in the right format.</span><span lang="tr">Qwen2.5-1.5B'yi NASA'nın açık outgassing veritabanıyla QLoRA ile eğittik. Malzeme ve koşul verildiğinde model TML / CVCM değerlerini ve uygunluk kararını doğru formatta veriyor.</span></p>
+    <div class="eyebrow">First experiment</div>
+    <h2>A 1.5B model learned the task on a laptop GPU.</h2>
+    <p class="sub mute">We fine-tuned Qwen2.5-1.5B with QLoRA on NASA's public outgassing database. Given a material and its conditions, the model returns TML / CVCM values and a pass/fail call in the right format.</p>
     <div class="res">
       <div class="big">
-        <div class="mute" style="font-size:14px"><span lang="en">Exact match · n = 200 unseen patterns</span><span lang="tr">Tam eşleşme · 200 yeni kalıp</span></div>
-        <div class="num" style="margin-top:12px"><small><span lang="en">7.5%</span><span lang="tr">%7,5</span> →</small><em><span lang="en">72.5%</span><span lang="tr">%72,5</span></em></div>
+        <div class="mute" style="font-size:14px">Exact match · n = 200 unseen patterns</div>
+        <div class="num" style="margin-top:12px"><small>7.5% →</small><em>72.5%</em></div>
         <div class="bar"><i style="width:72.5%"></i><u style="width:7.5%"></u></div>
-        <div class="mute" style="font-size:13px"><span lang="en">grey: base model · amber: after LoRA</span><span lang="tr">gri: temel model · sarı: LoRA sonrası</span></div>
+        <div class="mute" style="font-size:13px">grey: base model · amber: after LoRA</div>
       </div>
       <div class="big">
-        <div class="mute" style="font-size:14px"><span lang="en">Hand-written questions · n = 30</span><span lang="tr">Elle yazılmış sorular · n = 30</span></div>
-        <div class="num" style="margin-top:12px"><em><span lang="en">83.3%</span><span lang="tr">%83,3</span></em></div>
+        <div class="mute" style="font-size:14px">Hand-written questions · n = 30</div>
+        <div class="num" style="margin-top:12px"><em>83.3%</em></div>
         <div class="bar"><i style="width:83.3%"></i></div>
-        <div class="mute" style="font-size:13px"><span lang="en">Questions phrased the way an engineer would ask them</span><span lang="tr">Mühendisin soracağı şekilde yazılmış sorular</span></div>
+        <div class="mute" style="font-size:13px">Questions phrased the way an engineer would ask them</div>
       </div>
     </div>
     <div class="specs">
       <div><b>RTX 4050 · 6 GB</b></div>
-      <div><b>~52 <span lang="en">min</span><span lang="tr">dk</span></b> <span lang="en">training</span><span lang="tr">eğitim</span></div>
-      <div><span lang="en"><b>1.18%</b> of parameters trained</span><span lang="tr">Parametrelerin <b>%1,18</b>'i eğitildi</span></div>
-      <div><span lang="en">Next: larger models on rented H100 GPUs</span><span lang="tr">Sıradaki: kiralık H100'lerde daha büyük modeller</span></div>
+      <div><b>~52 min</b> training</div>
+      <div><b>1.18%</b> of parameters trained</div>
+      <div>Next: larger models on rented H100 GPUs</div>
     </div>
   </div>
 </section>
 
 <section class="light" id="materials">
   <div class="wrap">
-    <div class="eyebrow" style="color:#B07A12"><span lang="en">Focus materials</span><span lang="tr">Odak malzemeler</span></div>
-    <h2><span lang="en">For rockets, jets, missiles and armored platforms.</span><span lang="tr">Roket, jet, füze ve zırhlı platformlar için.</span></h2>
-    <p class="sub mute"><span lang="en">Materials that must survive heat, fatigue, vibration and vacuum.</span><span lang="tr">Sıcaklığa, yorulmaya, titreşime ve vakuma dayanması gereken malzemeler.</span></p>
+    <div class="eyebrow" style="color:#B07A12">Focus materials</div>
+    <h2>For rockets, jets, missiles and armored platforms.</h2>
+    <p class="sub mute">Materials that must survive heat, fatigue, vibration and vacuum.</p>
     <div class="mat">
-      <div class="card p1"><span class="ph"><span lang="en">Phase 1</span><span lang="tr">1. aşama</span></span><h3><span lang="en">Structural adhesives</span><span lang="tr">Yapısal yapıştırıcılar</span></h3><p class="mute"><span lang="en">Epoxy and acrylic systems</span><span lang="tr">Epoksi ve akrilik sistemler</span></p></div>
-      <div class="card p1"><span class="ph"><span lang="en">Phase 1</span><span lang="tr">1. aşama</span></span><h3><span lang="en">Composite resins</span><span lang="tr">Kompozit reçineleri</span></h3><p class="mute"><span lang="en">Matrices for carbon and glass fiber</span><span lang="tr">Karbon ve cam elyaf matrisleri</span></p></div>
-      <div class="card"><span class="ph"><span lang="en">Phase 2</span><span lang="tr">2. aşama</span></span><h3><span lang="en">Battery electrolytes</span><span lang="tr">Batarya elektrolitleri</span></h3><p class="mute"><span lang="en">Conductivity and thermal stability</span><span lang="tr">İletkenlik ve ısıl kararlılık</span></p></div>
-      <div class="card"><span class="ph"><span lang="en">Phase 2</span><span lang="tr">2. aşama</span></span><h3><span lang="en">Functional coatings</span><span lang="tr">Fonksiyonel kaplamalar</span></h3><p class="mute"><span lang="en">e.g. radar-absorbing coatings</span><span lang="tr">ör. radar soğurucu kaplamalar</span></p></div>
+      <div class="card p1"><span class="ph">Phase 1</span><h3>Structural adhesives</h3><p class="mute">Epoxy and acrylic systems</p></div>
+      <div class="card p1"><span class="ph">Phase 1</span><h3>Composite resins</h3><p class="mute">Matrices for carbon and glass fiber</p></div>
+      <div class="card"><span class="ph">Phase 2</span><h3>Battery electrolytes</h3><p class="mute">Conductivity and thermal stability</p></div>
+      <div class="card"><span class="ph">Phase 2</span><h3>Functional coatings</h3><p class="mute">e.g. radar-absorbing coatings</p></div>
     </div>
-    <p class="excl mute"><span lang="en">Energetic materials (explosives, propellants) are out of scope.</span><span lang="tr">Enerjik malzemeler (patlayıcı, itici yakıt) kapsam dışındadır.</span></p>
+    <p class="excl mute">Energetic materials (explosives, propellants) are out of scope.</p>
   </div>
 </section>
 
 <section id="team">
   <div class="wrap">
-    <div class="eyebrow"><span lang="en">Team</span><span lang="tr">Ekip</span></div>
-    <h2><span lang="en">Materials chemistry and platform requirements at the same table.</span><span lang="tr">Malzemenin kimyası ve platformun gereksinimleri aynı masada.</span></h2>
+    <div class="eyebrow">Team</div>
+    <h2>Materials chemistry and platform requirements at the same table.</h2>
     <div class="team" style="margin-top:36px">
       <div class="person">
         <h3>Sinan Gökmen</h3>
-        <div class="role"><span lang="en">Co-founder · Chemistry, İTÜ</span><span lang="tr">Kurucu Ortak · Kimya, İTÜ</span></div>
-        <p><span lang="en">Modeling and AI. Adhesive R&amp;D internship, AI + Monte Carlo simulations, graph-theory-based mass-spectrum prediction (<a href="https://github.com/SinanGokmen/chemigraph" target="_blank" rel="noopener">ChemiGraph</a>).</span><span lang="tr">Modelleme ve yapay zekâ. Yapıştırıcı Ar-Ge stajı, yapay zekâ + Monte Carlo simülasyonları, çizge teorisiyle kütle spektrumu tahmini (<a href="https://github.com/SinanGokmen/chemigraph" target="_blank" rel="noopener">ChemiGraph</a>).</span></p>
+        <div class="role">Co-founder · Chemistry, ITU</div>
+        <p>Modeling and AI. Adhesive R&amp;D internship, AI + Monte Carlo simulations, graph-theory-based mass-spectrum prediction (<a href="https://github.com/SinanGokmen/chemigraph" target="_blank" rel="noopener">ChemiGraph</a>).</p>
       </div>
       <div class="person">
         <h3>Efe Demirel</h3>
-        <div class="role"><span lang="en">Co-founder · Aerospace Engineering, İTÜ</span><span lang="tr">Kurucu Ortak · Uzay Mühendisliği, İTÜ</span></div>
-        <p><span lang="en">Platform requirements, testing and optimization. AI-assisted design, bird-strike work on additively manufactured lattice leading edges.</span><span lang="tr">Platform gereksinimleri, test ve optimizasyon. Yapay zekâ ile tasarım, eklemeli imalatla üretilmiş kafes yapılı hücum kenarında kuş çarpması çalışmaları.</span></p>
+        <div class="role">Co-founder · Aerospace Engineering, ITU</div>
+        <p>Platform requirements, testing and optimization. AI-assisted design, bird-strike work on additively manufactured lattice leading edges.</p>
       </div>
     </div>
   </div>
@@ -316,14 +309,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <section class="light" id="docs">
   <div class="wrap docs">
-    <img src="assets/tek_sayfa_ozet.png" alt="LandauMaterials one-page summary" loading="lazy">
+    <img src="assets/one_pager.png" alt="LandauMaterials one-page summary" loading="lazy">
     <div>
-      <div class="eyebrow" style="color:#B07A12"><span lang="en">Documents</span><span lang="tr">Dokümanlar</span></div>
-      <h2><span lang="en">Read more</span><span lang="tr">Daha fazlası</span></h2>
-      <p class="mute"><span lang="en">The documents below are in Turkish.</span><span lang="tr">Sunum, özet ve teknik notlar.</span></p>
+      <div class="eyebrow" style="color:#B07A12">Documents</div>
+      <h2>Read more</h2>
+      <p class="mute">Pitch deck, one-page summary and technical notes.</p>
       <div class="dl">
-        <a href="assets/LandauMaterials_Sunum.pdf" target="_blank" rel="noopener"><span lang="en">Pitch deck</span><span lang="tr">Sunum</span> <span>PDF · 10</span></a>
-        <a href="assets/LandauMaterials_Tek_Sayfa_Ozet.pdf" target="_blank" rel="noopener"><span lang="en">One-page summary</span><span lang="tr">Tek sayfa özet</span> <span>PDF · 1</span></a>
+        <a href="assets/LandauMaterials_Pitch_Deck.pdf" target="_blank" rel="noopener">Pitch deck <span>PDF · 10</span></a>
+        <a href="assets/LandauMaterials_One_Pager.pdf" target="_blank" rel="noopener">One-page summary <span>PDF · 1</span></a>
         <a href="https://github.com/SinanGokmen/LandauMaterials" target="_blank" rel="noopener">GitHub <span>README</span></a>
       </div>
     </div>
@@ -332,29 +325,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <section class="contact" id="contact">
   <div class="wrap">
-    <div class="eyebrow"><span lang="en">Contact</span><span lang="tr">İletişim</span></div>
-    <h2><span lang="en">Working on a hard formulation problem? Let's talk.</span><span lang="tr">Zor bir formülasyon probleminiz mi var? Konuşalım.</span></h2>
-    <p class="sub mute"><span lang="en">We're looking for pilot partners in defense, aerospace and energy storage.</span><span lang="tr">Savunma, havacılık ve enerji depolama alanında pilot iş ortakları arıyoruz.</span></p>
+    <div class="eyebrow">Contact</div>
+    <h2>Working on a hard formulation problem? Let's talk.</h2>
+    <p class="sub mute">We're looking for pilot partners in defense, aerospace and energy storage.</p>
     <a class="btn primary" href="mailto:gokmens23@itu.edu.tr">gokmens23@itu.edu.tr</a>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <div>© 2026 LandauMaterials · İstanbul</div>
-    <div><span lang="en">Built at Istanbul Technical University</span><span lang="tr">İstanbul Teknik Üniversitesi</span></div>
+    <div>© 2026 LandauMaterials · Istanbul</div>
+    <div>Built at Istanbul Technical University</div>
   </div>
 </footer>
 
-<script>
-(function(){
-  var root=document.documentElement, l=null;
-  try{ l=localStorage.getItem('lm-lang'); }catch(e){}
-  if(!l){ l=(navigator.language||'').toLowerCase().indexOf('tr')===0?'tr':'en'; }
-  function set(x){ root.setAttribute('data-l',x); root.lang=x; try{localStorage.setItem('lm-lang',x);}catch(e){} }
-  set(l);
-  document.querySelectorAll('.lang button').forEach(function(b){ b.addEventListener('click',function(){ set(b.dataset.set); }); });
-})();
-</script>
 </body>
 </html>

@@ -1,8 +1,8 @@
 # landaumaterials.github.io
 
-LandauMaterials şirket sitesi. Tek sayfa, İngilizce/Türkçe (sağ üstten dil seçimi).
+The LandauMaterials website: a single page in English.
 
-- `index.html` – site
-- `assets/` – logo, sunum ve tek sayfa özet PDF'leri
+- `index.html`: the site
+- `assets/`: logo, pitch deck and one-page summary PDFs
 
-Yayın: GitHub Pages, `main` dalının kökünden.
+Published with GitHub Pages from the root of the `main` branch.
